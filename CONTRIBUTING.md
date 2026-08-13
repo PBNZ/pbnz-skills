@@ -38,6 +38,21 @@ Open an issue using the **Feature request** template. For a proposed new skill, 
 4. Update [`CHANGELOG.md`](CHANGELOG.md) under the `Unreleased` section.
 5. Open a PR against `main` using the pull request template.
 
+## Conventions
+
+This repository follows the [RepoKit](https://github.com/PBNZ/repo-kit) standard.
+[`AGENTS.md`](AGENTS.md) is the map: it lists where everything lives, the rules that apply, and the
+places this repo deliberately deviates from the standard. Read it before a first contribution.
+
+- **[Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)** — `type(scope): summary`,
+  e.g. `docs(readme): fix the install snippet`. One concern per commit and per PR.
+- **Decisions get an ADR.** Anything structural — a new plugin listed with in-repo content, a change
+  to the release process, a new dependency — belongs in [`docs/adr/`](docs/adr/). Copy
+  [`docs/adr/0000-template.md`](docs/adr/0000-template.md) and take the next number.
+- **No email addresses or personal contact details** anywhere in the tree. This is a hard CI
+  failure, not a style preference — use the GitHub-native channels instead.
+- **Zero build.** No Node.js, no bundler, no compiled dependencies.
+
 ## Adding a new skill to an existing plugin
 
 Place the skill under the plugin's `skills/` directory:

@@ -28,6 +28,9 @@ ALLOWED_SUBSTRINGS = (
     "apache.org",
     "noreply.github.com",
     "users.noreply.github.com",
+    # GitHub's own web-flow commit identity. A platform address, not a personal
+    # contact — the RepoKit scripts under scripts/ match against it by design.
+    "noreply@github.com",
 )
 
 
