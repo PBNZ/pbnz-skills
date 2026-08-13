@@ -46,9 +46,14 @@ before installing.
 
 ## Repository state
 
-- `.claude-plugin/marketplace.json` — the marketplace manifest; plugins are reference entries pointing at their canonical repositories.
-- `scripts/`, `.github/workflows/` — validation and release tooling.
-- `CHANGELOG.md`, `LICENSE` (Apache-2.0), `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md` — governance files.
+- [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) — the marketplace manifest; plugins are reference entries pointing at their canonical repositories.
+- [`scripts/`](scripts/), [`.github/workflows/`](.github/workflows/) — validation and release tooling.
+- [`AGENTS.md`](AGENTS.md) — where everything lives and the conventions that apply, for humans and agents alike; [`CLAUDE.md`](CLAUDE.md) imports it.
+- [`docs/`](docs/) — decisions in [`docs/adr/`](docs/adr/), resume state in [`docs/CHECKPOINT.md`](docs/CHECKPOINT.md).
+- [`CHANGELOG.md`](CHANGELOG.md), [`LICENSE`](LICENSE) (Apache-2.0), [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md), [`CONTRIBUTING.md`](CONTRIBUTING.md), [`SECURITY.md`](SECURITY.md) — governance files.
+
+The repository follows the [RepoKit](https://github.com/PBNZ/repo-kit) standard (`collection`,
+Core + Public + Published). Start at [`AGENTS.md`](AGENTS.md).
 
 ## Licence
 

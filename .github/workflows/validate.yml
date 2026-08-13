@@ -39,3 +39,7 @@ jobs:
 
       - name: Scan SKILL.md bodies for safety issues
         run: python scripts/check_skill_safety.py
+
+      - name: RepoKit self-check
+        shell: pwsh
+        run: ./scripts/repokit-check.ps1

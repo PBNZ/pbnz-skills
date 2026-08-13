@@ -6,6 +6,21 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added
+
+- The repository now follows the [RepoKit](https://github.com/PBNZ/repo-kit) standard as a
+  `collection` at the Core + Public + Published tier. `AGENTS.md` (with the START-HERE map and an
+  adoption marker) is the canonical agent file and `CLAUDE.md` a thin import of it; `docs/adr/`
+  records decisions, starting with the profile itself (ADR-0001) and the reference-entry
+  architecture (ADR-0002); `docs/CHECKPOINT.md` carries the resume state. `scripts/repokit-check.ps1`
+  verifies the declared structure and now runs in the Validate workflow, and
+  `scripts/install-privacy-guard.ps1` installs a local pre-commit privacy hook (run once per clone).
+
+### Changed
+
+- `scripts/check_no_private_contact.py` allows the literal `noreply@github.com` — GitHub's
+  web-flow commit identity, which the RepoKit scripts match against by design.
+
 ## [0.6.2] — 2026-07-14
 
 ### Changed
