@@ -4,13 +4,13 @@ Resume state: what a fresh session needs to pick this repo up. Keep every line c
 pre-commit checklist has the tripwire, and stale entries are worse than none.
 
 - Last updated: 2026-08-13
-- Status: IN PROGRESS
+- Status: DONE
 - Released: 0.6.2 (2026-07-14) — three plugins listed, all as reference entries
-- In progress: RepoKit adoption, on branch `chore/repokit-adoption`, awaiting review
-- Next step: merge the adoption PR once the
-  [Validate workflow](https://github.com/PBNZ/pbnz-skills/actions/workflows/validate.yml) is green
-  — after that the repo is paused, with `[Unreleased]` holding the adoption entry until the next
-  listing change ships it
+- RepoKit adoption merged in
+  [#11](https://github.com/PBNZ/pbnz-skills/pull/11); `[Unreleased]` holds its changelog entry and
+  ships with the next listing change
+- In progress: nothing
+- Next step: paused — nothing pending
 
 One line per fact, current state only — history lives in `CHANGELOG.md` and git. If this repo
 adopts the living-docs add-on, `docs/STATE.json` can take over as the resume-state artifact;
